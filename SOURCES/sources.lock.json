@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "PPIx-QuoteLike-0.023.tar.gz",
+      "gost12": "680805427c53c5a04077605f1268520f970b04b9a7ddca83ac4c6bf0240efa3f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "PPIx-QuoteLike-0.023.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/W/WY/WYANT/PPIx-QuoteLike-0.023.tar.gz",
+      "sha256": "3576a3149d2c53e07e9737b7892be5cfb84a499a6ef1df090b713b0544234d21",
+      "size": 76751,
+      "token": "https://cpan.metacpan.org/authors/id/W/WY/WYANT/PPIx-QuoteLike-0.023.tar.gz",
+      "wanted": "PPIx-QuoteLike-0.023.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-PPIx-QuoteLike",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.023-1",
+    "name": "perl-PPIx-QuoteLike",
+    "release": "1",
+    "version": "0.023"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-PPIx-QuoteLike.spec",
+    "gost12": "0e7d57b73b44b7c61586695830bad276fd30c671d833bd5e1c34f0a8873235e7",
+    "preprocessed_sha256": "7532cc141c33e3ab2b9d1568dfd0a510493ed64cc66dc3eb5f5d5a41134cc2c4",
+    "sha256": "af6a58e7e553dcc249faa5e622caad0bb503913c097fea1e32fe5b165e18e178"
+  }
+}

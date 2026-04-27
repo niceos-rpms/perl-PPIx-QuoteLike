@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/PPIx-QuoteLike"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-PPIx-QuoteLike",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-PPIx-QuoteLike"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.023-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "af6a58e7e553dcc249faa5e622caad0bb503913c097fea1e32fe5b165e18e178"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5d69ee56b723200e22f0eab0e92ae8914c4e310daa5e8c312171a48d283b4300"
+        }
+      ],
+      "purl": "pkg:rpm/perl-PPIx-QuoteLike@0.023-1",
+      "type": "library",
+      "version": "0.023-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3576a3149d2c53e07e9737b7892be5cfb84a499a6ef1df090b713b0544234d21"
+        }
+      ],
+      "name": "PPIx-QuoteLike-0.023.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/W/WY/WYANT/PPIx-QuoteLike-0.023.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "PPIx-QuoteLike-0.023.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/PPIx-QuoteLike"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-PPIx-QuoteLike",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-PPIx-QuoteLike"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.023-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "af6a58e7e553dcc249faa5e622caad0bb503913c097fea1e32fe5b165e18e178"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5d69ee56b723200e22f0eab0e92ae8914c4e310daa5e8c312171a48d283b4300"
+        }
+      ],
+      "purl": "pkg:rpm/perl-PPIx-QuoteLike@0.023-1",
+      "type": "library",
+      "version": "0.023-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

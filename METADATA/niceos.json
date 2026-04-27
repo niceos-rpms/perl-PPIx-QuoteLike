@@ -1,0 +1,123 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-ppix-quotelike:perl-ppix-quotelike:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(List::Util)",
+      "perl(PPI::Document) >= 1.238",
+      "perl(PPI::Dumper) >= 1.238",
+      "perl(Readonly)",
+      "perl(Scalar::Util)",
+      "perl(Test::More) >= 0.88",
+      "perl(base)",
+      "perl(charnames)",
+      "perl(constant)",
+      "perl(lib)",
+      "perl(open)",
+      "perl(re)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(PPI::Document) >= 1.238",
+      "perl(PPI::Dumper) >= 1.238",
+      "perl(open)",
+      "perl-PPIx-QuoteLike = 0.023-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-PPIx-QuoteLike@0.023-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5d69ee56b723200e22f0eab0e92ae8914c4e310daa5e8c312171a48d283b4300",
+  "metadata_format": 2,
+  "package_dir": "perl-PPIx-QuoteLike",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-PPIx-QuoteLike.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "PPIx-QuoteLike-0.023.tar.gz",
+        "gost12": "680805427c53c5a04077605f1268520f970b04b9a7ddca83ac4c6bf0240efa3f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "PPIx-QuoteLike-0.023.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/W/WY/WYANT/PPIx-QuoteLike-0.023.tar.gz",
+        "sha256": "3576a3149d2c53e07e9737b7892be5cfb84a499a6ef1df090b713b0544234d21",
+        "size": 76751,
+        "token": "https://cpan.metacpan.org/authors/id/W/WY/WYANT/PPIx-QuoteLike-0.023.tar.gz",
+        "wanted": "PPIx-QuoteLike-0.023.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.023-1",
+    "gost12": "0e7d57b73b44b7c61586695830bad276fd30c671d833bd5e1c34f0a8873235e7",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-PPIx-QuoteLike",
+    "preprocessed_sha256": "7532cc141c33e3ab2b9d1568dfd0a510493ed64cc66dc3eb5f5d5a41134cc2c4",
+    "release": "1",
+    "sha256": "af6a58e7e553dcc249faa5e622caad0bb503913c097fea1e32fe5b165e18e178",
+    "summary": "Parse Perl string literals and string-literal-like things",
+    "url": "https://metacpan.org/release/PPIx-QuoteLike",
+    "version": "0.023"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
